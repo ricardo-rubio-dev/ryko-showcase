@@ -9,8 +9,10 @@
 
 <p align="center">
   Plataforma SaaS para la recepción de gimnasios: check-in, socios, membresías, cobros, clases y una app para los socios.<br>
-  <a href="https://rykoapp.pages.dev"><strong>rykoapp.pages.dev</strong></a>
+  <a href="https://rykoapp.pages.dev"><strong>rykoapp.pages.dev</strong></a> · <a href="README.en.md">Read in English</a>
 </p>
+
+> **🇺🇸 In English:** RYKO is a multi-tenant SaaS platform for gym front desks that I designed, built and run end to end. It has four apps from one codebase: an offline-first front desk (Electron), an owner dashboard, a members' PWA and an operations console. It's built with FastAPI, PostgreSQL, React and TypeScript, and self-hosted with Docker and Cloudflare Tunnel. The code is private, and I'm happy to walk through it live in an interview. **[Full README in English →](README.en.md)**
 
 ---
 
